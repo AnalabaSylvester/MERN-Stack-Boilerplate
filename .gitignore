@@ -17,7 +17,6 @@ build
 
 # misc
 .DS_Store
-.env
 .env.sh
 .env.development.local
 .env.test.local
@@ -35,3 +34,4 @@ yarn-error.log*
 /backend/src/api/uploads/*.docx
 /backend/src/api/uploads/*.doc
 /backend/src/api/uploads/*.md
+config.bat
